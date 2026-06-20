@@ -1,0 +1,6 @@
+{
+  "name": "Random Seat Manager",
+  "description": "교실 자리 배치를 무작위로 구성하며, 남녀 짝꿍 우선 배치, 특정 학생 고정, 거리두기 등 다양한 조건을 지원하는 랜덤 자리 배치 매니저입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
